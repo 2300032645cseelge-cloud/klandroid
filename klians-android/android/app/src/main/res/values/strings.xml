@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Klians</string>
+    <string name="title_activity_main">Klians</string>
+    <string name="package_name">com.klians.app</string>
+    <string name="custom_url_scheme">com.klians.app</string>
+</resources>
